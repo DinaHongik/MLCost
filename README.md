@@ -15,8 +15,8 @@ Trained on 17,611 MLPerf training records (v0.5–v4.1).
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/mlcost.git
-cd mlcost
+git clone https://github.com/DinaHongik/MLCost.git
+cd MLCost
 pip install -r requirements.txt
 ```
 
